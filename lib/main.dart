@@ -1,9 +1,15 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:news_app/core/provider/setting_provider.dart';
 import 'package:news_app/core/theme/app_theme.dart';
+import 'package:provider/provider.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(
+    ChangeNotifierProvider(
+      create: (context) => SettingProvider(),
+      child: MyApp(),
+    ),
+  );
 }
 
 class MyApp extends StatelessWidget {
@@ -11,13 +17,13 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final SettingProvider settings = SettingProvider();
+    final settings = Provider.of<SettingProvider>(context);
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       locale: Locale(settings.currentLanguage),
       themeMode: settings.currentThem,
-      t
-  
+      theme: AppTheme.lightTheme,
+      darkTheme: AppTheme.darkTheme,
     );
   }
 }

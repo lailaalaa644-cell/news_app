@@ -1,9 +1,10 @@
-import 'package:flutter/material.dart';
+
+import 'package:material_ui/material_ui.dart';
 import 'package:news_app/core/theme/app_colors.dart';
 
 
 abstract class AppTheme {
-  static ThemeData get lightTheme => ThemeData(
+  static ThemeData? lightTheme = ThemeData(
     useMaterial3: true,
     brightness: Brightness.light,
     scaffoldBackgroundColor: AppColors.scaffoldColor,
@@ -87,7 +88,7 @@ abstract class AppTheme {
     ),
   );
 
- static ThemeData get darkTheme => ThemeData(
+  static ThemeData darkTheme = ThemeData(
     useMaterial3: true,
     brightness: Brightness.dark,
     scaffoldBackgroundColor: AppColors.scaffoldDarkColor,
