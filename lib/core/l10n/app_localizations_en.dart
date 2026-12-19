@@ -10,7 +10,7 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appName => 'News App';
+  String get appName => 'NewsApp';
 
   @override
   String get home => 'Home';
@@ -28,10 +28,19 @@ class AppLocalizationsEn extends AppLocalizations {
   String get business => 'Business';
 
   @override
-  String get sports => 'Sports';
+  String get entertainment => 'Entertainment';
+
+  @override
+  String get health => 'Health';
+
+  @override
+  String get science => 'Science';
 
   @override
   String get technology => 'Technology';
+
+  @override
+  String get sports => 'Sports';
 
   @override
   String get viewAll => 'View All';

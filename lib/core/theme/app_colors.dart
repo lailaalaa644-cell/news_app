@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:news_app/core/provider/setting_provider.dart';
 import 'package:provider/provider.dart';
 
 abstract class AppColors {
@@ -43,36 +44,36 @@ abstract class AppColors {
   static const Color mutedIconDarkColor = Color(0xFF808080);
   static const Color overlayDarkColor = Color(0x8F121212);
 
-  // static bool _isDark(BuildContext context) =>
-  //     Provider.of<SettingProvider>(context).isDarkMode();
+  static bool _isDark(BuildContext context) =>
+      Provider.of<SettingProvider>(context).isDarkMode();
 
-  // static Color getPrimaryColor(BuildContext context) =>
-  //     _isDark(context) ? primaryDarkColor : primaryColor;
+  static Color getPrimaryColor(BuildContext context) =>
+      _isDark(context) ? primaryDarkColor : primaryColor;
 
-  // static Color getScaffoldColor(BuildContext context) =>
-  //     _isDark(context) ? scaffoldDarkColor : scaffoldColor;
+  static Color getScaffoldColor(BuildContext context) =>
+      _isDark(context) ? scaffoldDarkColor : scaffoldColor;
 
-  // static Color getMainTextColor(BuildContext context) =>
-  //     _isDark(context) ? mainTextDarkColor : mainTextColor;
+  static Color getMainTextColor(BuildContext context) =>
+      _isDark(context) ? mainTextDarkColor : mainTextColor;
 
-  // static Color getSecTextColor(BuildContext context) =>
-  //     _isDark(context) ? secTextDarkColor : secTextColor;
+  static Color getSecTextColor(BuildContext context) =>
+      _isDark(context) ? secTextDarkColor : secTextColor;
 
-  // static Color getCardColor(BuildContext context) =>
-  //     _isDark(context) ? cardDarkColor : cardColor;
+  static Color getCardColor(BuildContext context) =>
+      _isDark(context) ? cardDarkColor : cardColor;
 
-  // static Color getInputColor(BuildContext context) =>
-  //     _isDark(context) ? inputDarkColor : inputColor;
+  static Color getInputColor(BuildContext context) =>
+      _isDark(context) ? inputDarkColor : inputColor;
 
-  // static Color getBorderColor(BuildContext context) =>
-  //     _isDark(context) ? borderDarkColor : borderColor;
+  static Color getBorderColor(BuildContext context) =>
+      _isDark(context) ? borderDarkColor : borderColor;
 
-  // static Color getIconColor(BuildContext context) =>
-  //     _isDark(context) ? iconDarkColor : iconColor;
+  static Color getIconColor(BuildContext context) =>
+      _isDark(context) ? iconDarkColor : iconColor;
 
-  // static Color getMutedIconColor(BuildContext context) =>
-  //     _isDark(context) ? mutedIconDarkColor : mutedIconDarkColor;
+  static Color getMutedIconColor(BuildContext context) =>
+      _isDark(context) ? mutedIconDarkColor : mutedIconDarkColor;
 
-  // static Color getOverlayColor(BuildContext context) =>
-  //     _isDark(context) ? overlayDarkColor : overlayColor;
+  static Color getOverlayColor(BuildContext context) =>
+      _isDark(context) ? blackOverlay80 : whiteOverlay80;
 }

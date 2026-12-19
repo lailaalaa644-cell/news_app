@@ -28,10 +28,19 @@ class AppLocalizationsAr extends AppLocalizations {
   String get business => 'أعمال';
 
   @override
-  String get sports => 'رياضة';
+  String get entertainment => 'ترفيه';
+
+  @override
+  String get health => 'صحة';
+
+  @override
+  String get science => 'علوم';
 
   @override
   String get technology => 'تكنولوجيا';
+
+  @override
+  String get sports => 'رياضة';
 
   @override
   String get viewAll => 'عرض الكل';
