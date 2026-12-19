@@ -101,7 +101,7 @@ abstract class AppLocalizations {
   /// No description provided for @appName.
   ///
   /// In en, this message translates to:
-  /// **'News App'**
+  /// **'NewsApp'**
   String get appName;
 
   /// No description provided for @home.
@@ -134,17 +134,35 @@ abstract class AppLocalizations {
   /// **'Business'**
   String get business;
 
-  /// No description provided for @sports.
+  /// No description provided for @entertainment.
   ///
   /// In en, this message translates to:
-  /// **'Sports'**
-  String get sports;
+  /// **'Entertainment'**
+  String get entertainment;
+
+  /// No description provided for @health.
+  ///
+  /// In en, this message translates to:
+  /// **'Health'**
+  String get health;
+
+  /// No description provided for @science.
+  ///
+  /// In en, this message translates to:
+  /// **'Science'**
+  String get science;
 
   /// No description provided for @technology.
   ///
   /// In en, this message translates to:
   /// **'Technology'**
   String get technology;
+
+  /// No description provided for @sports.
+  ///
+  /// In en, this message translates to:
+  /// **'Sports'**
+  String get sports;
 
   /// No description provided for @viewAll.
   ///
