@@ -4,13 +4,14 @@ import 'package:news_app/core/gen/assets.gen.dart';
 import 'package:news_app/core/l10n/app_localizations.dart';
 import 'package:news_app/core/theme/app_colors.dart';
 import 'package:news_app/features/home/data/category_data.dart';
+import 'package:news_app/features/home/data/models/category_model.dart';
 import 'package:news_app/features/home/presenter/widgets/app_bar_widget.dart';
 import 'package:news_app/features/home/presenter/widgets/category_contener.dart';
 import 'package:news_app/features/home/presenter/widgets/drawer.dart';
 
 class Home extends StatelessWidget {
-  const new({super.key});
-
+  new({super.key});
+  CategoryModel? selectedCategories;
   @override
   Widget build(BuildContext context) {
     final categories = getCategoryData(context);
@@ -20,7 +21,9 @@ class Home extends StatelessWidget {
       child: Scaffold(
         drawer: AppDrawer(),
         appBar: AppBarWidget(),
-        body: Padding(
+        body:selectedCategories!=null?
+        SizedBox():
+         Padding(
           padding: const EdgeInsets.all(16.0),
           child: SingleChildScrollView(
             child: Column(

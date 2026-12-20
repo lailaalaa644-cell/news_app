@@ -27,6 +27,7 @@ dependencies:
   provider: ^6.1.6
   google_fonts: ^9.0.0
   flutter_svg: ^2.6.0
+  action_slider: ^0.7.0
 
 dev_dependencies:
   flutter_test:
