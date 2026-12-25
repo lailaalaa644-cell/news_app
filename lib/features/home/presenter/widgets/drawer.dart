@@ -1,14 +1,16 @@
-import 'package:flutter/widgets.dart';
 import 'package:flutter_bounceable/flutter_bounceable.dart';
 import 'package:material_ui/material_ui.dart';
+
 import 'package:news_app/core/gen/assets.gen.dart';
 import 'package:news_app/core/l10n/app_localizations.dart';
 import 'package:news_app/core/provider/setting_provider.dart';
 import 'package:news_app/core/theme/app_colors.dart';
+import 'package:news_app/core/utils/shared_pref_storge_utils.dart';
 import 'package:provider/provider.dart';
 
 class AppDrawer extends StatelessWidget {
-  const new({super.key});
+  AppDrawer({super.key, required this.onTap});
+  final VoidCallback? onTap;
 
   @override
   Widget build(BuildContext context) {
@@ -39,9 +41,7 @@ class AppDrawer extends StatelessWidget {
               spacing: 24,
               children: [
                 Bounceable(
-                  onTap: () {
-                    Navigator.pop(context);
-                  },
+                  onTap: onTap,
                   child: Row(
                     spacing: 8,
                     children: [
@@ -96,10 +96,15 @@ class AppDrawer extends StatelessWidget {
                               ?.copyWith(color: AppColors.white),
                           items: [
                             DropdownMenuItem(
+                          
                               value: ThemeMode.light,
                               child: Text(appLocalization.light),
                             ),
                             DropdownMenuItem(
+                              onTap: () async {
+                              
+                                provider.changeThemeMode(ThemeMode.dark);
+                              },
                               value: ThemeMode.dark,
                               child: Text(appLocalization.dark),
                             ),

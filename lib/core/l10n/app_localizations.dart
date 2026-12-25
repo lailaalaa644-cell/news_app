@@ -217,6 +217,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Search'**
   String get search;
+
+  /// No description provided for @viewFullArticle.
+  ///
+  /// In en, this message translates to:
+  /// **'View Full Article'**
+  String get viewFullArticle;
 }
 
 class _AppLocalizationsDelegate

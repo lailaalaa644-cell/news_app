@@ -5,16 +5,19 @@ import 'package:news_app/core/gen/assets.gen.dart';
 import 'package:news_app/core/l10n/app_localizations.dart';
 import 'package:news_app/core/theme/app_colors.dart';
 import 'package:news_app/features/home/data/category_data.dart';
-import 'package:news_app/features/home/presenter/screens/category_news_screen.dart';
+import 'package:news_app/features/home/data/models/category_model.dart';
+import 'package:news_app/features/home/presenter/screens/selected_categorie_view.dart';
 
 class CategoryContener extends StatelessWidget {
-  new({super.key, required this.index});
+  new({super.key, required this.index, this.onCategorySelected});
   int index;
+  final ValueChanged<CategoryModel>? onCategorySelected;
   @override
   Widget build(BuildContext context) {
     final textThem = Theme.of(context).textTheme;
     final appLocalization = AppLocalizations.of(context)!;
     final categories = getCategoryData(context);
+    final category = categories[index];
     return Container(
       height: 200,
       width: double.infinity,
@@ -91,12 +94,8 @@ class CategoryContener extends StatelessWidget {
                     controller.loading();
                     await Future.delayed(const Duration(milliseconds: 160));
                     controller.success();
-                    await Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (_) => const CategoryNewsScreen(),
-                      ),
-                    );
+                  onCategorySelected?.call(category);
+
                     controller.reset();
                   },
                 ),

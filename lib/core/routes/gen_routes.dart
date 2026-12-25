@@ -1,7 +1,7 @@
-import 'package:flutter/material.dart';
-import 'package:flutter/widgets.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:news_app/core/routes/app_route_name.dart';
 import 'package:news_app/features/home/presenter/screens/home.dart';
+import 'package:news_app/features/home/presenter/screens/search_viwe.dart';
 import 'package:news_app/features/splash/splash.dart';
 
 Route<dynamic> onGenerateRoute(RouteSettings settings) {
@@ -14,6 +14,11 @@ Route<dynamic> onGenerateRoute(RouteSettings settings) {
     case AppRouteName.home:
       return MaterialPageRoute(
         builder: (context) => Home(),
+        settings: settings,
+      );
+    case AppRouteName.search:
+      return MaterialPageRoute(
+        builder: (context) => SearchViwe(),
         settings: settings,
       );
 

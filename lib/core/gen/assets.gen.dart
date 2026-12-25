@@ -26,6 +26,9 @@ class $AssetsIconsGen {
   /// File path: assets/icons/back.svg
   SvgGenImage get back => const SvgGenImage('assets/icons/back.svg');
 
+  /// File path: assets/icons/close.svg
+  SvgGenImage get close => const SvgGenImage('assets/icons/close.svg');
+
   /// File path: assets/icons/lang.svg
   SvgGenImage get lang => const SvgGenImage('assets/icons/lang.svg');
 
@@ -36,7 +39,15 @@ class $AssetsIconsGen {
   SvgGenImage get them => const SvgGenImage('assets/icons/them.svg');
 
   /// List of all assets
-  List<dynamic> get values => [home, backRight, back, lang, search, them];
+  List<dynamic> get values => [
+    home,
+    backRight,
+    back,
+    close,
+    lang,
+    search,
+    them,
+  ];
 }
 
 class $AssetsImgsGen {
@@ -55,6 +66,16 @@ class $AssetsImgsGen {
 
   /// List of all assets
   List<AssetGenImage> get values => [splashDart, splashLight];
+}
+
+class $AssetsLottieGen {
+  const $AssetsLottieGen();
+
+  /// File path: assets/lottie/loading.json
+  String get loading => 'assets/lottie/loading.json';
+
+  /// List of all assets
+  List<String> get values => [loading];
 }
 
 class $AssetsImgsCategoryGen {
@@ -138,6 +159,7 @@ class $AssetsImgsCategoryGen {
 abstract final class Assets {
   static const $AssetsIconsGen icons = $AssetsIconsGen();
   static const $AssetsImgsGen imgs = $AssetsImgsGen();
+  static const $AssetsLottieGen lottie = $AssetsLottieGen();
 }
 
 class AssetGenImage {
